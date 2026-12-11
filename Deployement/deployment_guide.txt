@@ -1,0 +1,206 @@
+==================================================
+FRAUD DETECTION SYSTEM DEPLOYMENT GUIDE
+==================================================
+
+--------------------------------------------------
+1. PROJECT OVERVIEW
+--------------------------------------------------
+
+This project is a Machine Learning based
+Fraud Detection System developed using:
+
+- Python
+- FastAPI
+- React + Vite
+- Random Forest Classifier
+
+The system detects whether a transaction
+is fraudulent or genuine based on
+transaction details.
+
+==================================================
+2. SOFTWARE REQUIREMENTS
+==================================================
+
+Required Software:
+
+1. Python 3.13
+
+2. Node.js
+
+3. VS Code (Recommended)
+
+4. Git (Optional)
+
+==================================================
+3. PROJECT STRUCTURE
+==================================================
+
+fraud-detection-system/
+
+│
+├── backend/
+│
+├── frontend/
+│
+├── ML_models/
+│
+├── datasets/
+│
+├── Visualisations/
+│
+├── deployment/
+│
+├── requirements.txt
+│
+└── README.md
+
+==================================================
+4. PYTHON VIRTUAL ENVIRONMENT
+==================================================
+
+STEP 1:
+Open terminal inside project folder.
+
+Example:
+
+C:\fraud-detection-system
+
+STEP 2:
+Create virtual environment.
+
+Command:
+
+python -m venv venv
+
+STEP 3:
+Activate virtual environment.
+
+Command:
+
+venv\Scripts\activate
+
+==================================================
+5. INSTALLING REQUIRED LIBRARIES
+==================================================
+
+Install all required Python libraries.
+
+Command:
+
+pip install -r requirements.txt
+
+==================================================
+6. BACKEND SETUP
+==================================================
+
+STEP 1:
+Navigate to project root folder.
+
+Example:
+
+C:\fraud-detection-system
+
+STEP 2:
+Activate virtual environment.
+
+Command:
+
+venv\Scripts\activate
+
+STEP 3:
+Start FastAPI backend server.
+
+Command:
+
+python -m uvicorn backend.app:app --reload
+
+STEP 4:
+Backend server starts at:
+
+http://127.0.0.1:8000
+
+==================================================
+7. FRONTEND SETUP
+==================================================
+
+STEP 1:
+Open frontend folder terminal.
+
+STEP 2:
+Install node modules.
+
+Command:
+
+npm install
+
+STEP 3:
+Run React frontend.
+
+Command:
+
+npm run dev
+
+STEP 4:
+Frontend runs at:
+
+http://localhost:5173
+
+==================================================
+8. MACHINE LEARNING MODEL
+==================================================
+
+Saved trained model location:
+
+ML_models/saved_models/final_model.pkl
+
+Machine Learning Algorithm Used:
+
+Random Forest Classifier
+
+==================================================
+9. VISUALIZATIONS
+==================================================
+
+Generated graphs are stored inside:
+
+Visualisations/
+
+Graphs Included:
+
+- Fraud vs Genuine Transactions
+- Correlation Heatmap
+- Transaction Type Distribution
+- Fraud Distribution by Type
+- Outlier Scatter Plot
+- Amount Distribution
+- Model Accuracy Comparison
+
+==================================================
+10. PROJECT FEATURES
+==================================================
+
+- Fraud Detection using Machine Learning
+- FastAPI Backend API
+- React Frontend
+- Dynamic Transaction Inputs
+- Rule-Based Fraud Detection
+- Random Forest Prediction
+- Data Visualization
+- Modular Backend Architecture
+
+==================================================
+11. API ENDPOINT
+==================================================
+
+Prediction API Endpoint:
+
+POST /predict
+
+Backend URL:
+
+http://127.0.0.1:8000/predict
+
+==================================================
+12. END OF DEPLOYMENT GUIDE
+==================================================

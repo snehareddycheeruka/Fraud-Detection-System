@@ -1,11 +1,13 @@
 Fraud Detection System
 
 Project Overview:
+
 The Fraud Detection System is a Machine Learning based web application developed to identify fraudulent financial transactions. The system analyzes transaction information such as transaction amount, transaction type, sender balance, receiver balance, and balance movement patterns to determine whether a transaction is genuine or fraudulent.
 The project combines Machine Learning prediction with rule-based fraud analysis to improve fraud detection accuracy and provide better transaction insights.
 The system uses a Random Forest Classifier as the final prediction model because it achieved the highest accuracy among all trained models.
 
 Objectives of the Project:
+
 To detect fraudulent financial transactions using Machine Learning.
 To analyze transaction patterns and abnormal balance movements.
 To build a real-time fraud prediction system.
@@ -14,6 +16,7 @@ To visualize transaction data using graphs and charts.
 To improve fraud detection using rule-based validation.
 
 Technologies Used:
+
 Frontend Technologies
 React
 Vite
@@ -22,6 +25,7 @@ CSS
 The frontend provides an interactive user interface where users can enter transaction details and view fraud prediction results.
 
 Backend Technologies:
+
 FastAPI
 Python
 The backend handles API requests, transaction processing, fraud analysis, and Machine Learning prediction.
